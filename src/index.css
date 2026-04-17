@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+html{
+    scroll-behavior: smooth;
+}
+.box:hover{
+ 
+  border: 3px solid #0000;
+  border-radius: 12px;
+  background: linear-gradient(white) padding-box, linear-gradient(
+        var(--angle),
+        #f7f5f5,
+        #687aff
+      ) border-box;
+  animation: 3s rotate linear infinite;
+}
+
+@keyframes rotate {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
